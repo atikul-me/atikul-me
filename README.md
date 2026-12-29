@@ -18,6 +18,8 @@
 </div>
 
 ### 🔭 Current Ventures
+- **Founder & CEO** at <a href="https://www.facebook.com/fatihdynamics"> from November 2026 - Present
+  <img src="https://img.shields.io/badge/JHURI-LAB.PAGES.DEV-222222?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Jhuri Lab | FATIH DYNAMICS">
 - **Technology Associate** at <a href="https://ukil.com.bd"> from November 2026 - Present
   <img src="https://img.shields.io/badge/UKIL.COM.BD-222222?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Ukil">
 - **Tech Intern** at <a href="https://ukil.com.bd"> from February 2026 - October 2026
